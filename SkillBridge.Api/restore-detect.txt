@@ -1,0 +1,698 @@
+
+restore-diag.txt:28:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.props(91,5): message : Property reassignment: $(AssemblySearchPaths)="{CandidateAssemblyFiles};{HintPathFromItem};{TargetFrameworkDirectory}" (previous value: "{CandidateAssemblyFiles};{HintPathFromItem}") at C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.props (91,5)
+restore-diag.txt:29:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.props(92,5): message : Property reassignment: $(AssemblySearchPaths)="{CandidateAssemblyFiles};{HintPathFromItem};{TargetFrameworkDirectory};{RawFileName}" (previous value: "{CandidateAssemblyFiles};{HintPathFromItem};{TargetFrameworkDirectory}") at C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.props (92,5)
+restore-diag.txt:53:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.TargetFrameworkInference.targets(81,5): message : Property reassignment: $(TargetPlatformVersion)="" (previous value: "0.0") at C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.TargetFrameworkInference.targets (81,5)
+restore-diag.txt:56:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.DefaultOutputPaths.targets(142,5): message : Property reassignment: $(OutputPath)="bin\Debug\net9.0\" (previous value: "bin\Debug\") at C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.DefaultOutputPaths.targets (142,5)
+restore-diag.txt:57:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.DefaultOutputPaths.targets(147,5): message : Property reassignment: $(IntermediateOutputPath)="obj\Debug\net9.0\" (previous value: "obj\Debug\") at C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.DefaultOutputPaths.targets (147,5)
+restore-diag.txt:81:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.PackageDependencyResolution.targets(29,5): message : Property reassignment: $(ProjectAssetsCacheFile)="C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\obj\Debug\net9.0\SkillBridge.Api.assets.cache" (previous value: "obj\Debug\net9.0\SkillBridge.Api.assets.cache") at C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.PackageDependencyResolution.targets (29,5)
+restore-diag.txt:120:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.DefaultItems.targets(41,5): message : Property reassignment: $(DefaultItemExcludes)=";**\node_modules\**;node_modules\**;**\jspm_packages\**;jspm_packages\**;**\bower_components\**;bower_components\**;**\packages.lock.json;bin\Debug\/**;obj\Debug\/**;bin\/**;obj\/**;bin\Debug\net9.0\publish\/**" (previous value: ";**\node_modules\**;node_modules\**;**\jspm_packages\**;jspm_packages\**;**\bower_components\**;bower_components\**;**\packages.lock.json;bin\Debug\/**;obj\Debug\/**;bin\/**;obj\/**") at C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.DefaultItems.targets (41,5)
+restore-diag.txt:121:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.DefaultItems.targets(44,5): message : Property reassignment: $(DefaultItemExcludes)=";**\node_modules\**;node_modules\**;**\jspm_packages\**;jspm_packages\**;**\bower_components\**;bower_components\**;**\packages.lock.json;bin\Debug\/**;obj\Debug\/**;bin\/**;obj\/**;bin\Debug\net9.0\publish\/**;**/*.user" (previous value: ";**\node_modules\**;node_modules\**;**\jspm_packages\**;jspm_packages\**;**\bower_components\**;bower_components\**;**\packages.lock.json;bin\Debug\/**;obj\Debug\/**;bin\/**;obj\/**;bin\Debug\net9.0\publish\/**") at C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.DefaultItems.targets (44,5)
+restore-diag.txt:122:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.DefaultItems.targets(45,5): message : Property reassignment: $(DefaultItemExcludes)=";**\node_modules\**;node_modules\**;**\jspm_packages\**;jspm_packages\**;**\bower_components\**;bower_components\**;**\packages.lock.json;bin\Debug\/**;obj\Debug\/**;bin\/**;obj\/**;bin\Debug\net9.0\publish\/**;**/*.user;**/*.*proj" (previous value: ";**\node_modules\**;node_modules\**;**\jspm_packages\**;jspm_packages\**;**\bower_components\**;bower_components\**;**\packages.lock.json;bin\Debug\/**;obj\Debug\/**;bin\/**;obj\/**;bin\Debug\net9.0\publish\/**;**/*.user") at C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.DefaultItems.targets (45,5)
+restore-diag.txt:123:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.DefaultItems.targets(46,5): message : Property reassignment: $(DefaultItemExcludes)=";**\node_modules\**;node_modules\**;**\jspm_packages\**;jspm_packages\**;**\bower_components\**;bower_components\**;**\packages.lock.json;bin\Debug\/**;obj\Debug\/**;bin\/**;obj\/**;bin\Debug\net9.0\publish\/**;**/*.user;**/*.*proj;**/*.sln" (previous value: ";**\node_modules\**;node_modules\**;**\jspm_packages\**;jspm_packages\**;**\bower_components\**;bower_components\**;**\packages.lock.json;bin\Debug\/**;obj\Debug\/**;bin\/**;obj\/**;bin\Debug\net9.0\publish\/**;**/*.user;**/*.*proj") at C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.DefaultItems.targets (46,5)
+restore-diag.txt:124:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.DefaultItems.targets(47,5): message : Property reassignment: $(DefaultItemExcludes)=";**\node_modules\**;node_modules\**;**\jspm_packages\**;jspm_packages\**;**\bower_components\**;bower_components\**;**\packages.lock.json;bin\Debug\/**;obj\Debug\/**;bin\/**;obj\/**;bin\Debug\net9.0\publish\/**;**/*.user;**/*.*proj;**/*.sln;**/*.slnx" (previous value: ";**\node_modules\**;node_modules\**;**\jspm_packages\**;jspm_packages\**;**\bower_components\**;bower_components\**;**\packages.lock.json;bin\Debug\/**;obj\Debug\/**;bin\/**;obj\/**;bin\Debug\net9.0\publish\/**;**/*.user;**/*.*proj;**/*.sln") at C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.DefaultItems.targets (47,5)
+restore-diag.txt:125:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.DefaultItems.targets(48,5): message : Property reassignment: $(DefaultItemExcludes)=";**\node_modules\**;node_modules\**;**\jspm_packages\**;jspm_packages\**;**\bower_components\**;bower_components\**;**\packages.lock.json;bin\Debug\/**;obj\Debug\/**;bin\/**;obj\/**;bin\Debug\net9.0\publish\/**;**/*.user;**/*.*proj;**/*.sln;**/*.slnx;**/*.vssscc" (previous value: ";**\node_modules\**;node_modules\**;**\jspm_packages\**;jspm_packages\**;**\bower_components\**;bower_components\**;**\packages.lock.json;bin\Debug\/**;obj\Debug\/**;bin\/**;obj\/**;bin\Debug\net9.0\publish\/**;**/*.user;**/*.*proj;**/*.sln;**/*.slnx") at C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.DefaultItems.targets (48,5)
+restore-diag.txt:126:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.DefaultItems.targets(49,5): message : Property reassignment: $(DefaultItemExcludes)=";**\node_modules\**;node_modules\**;**\jspm_packages\**;jspm_packages\**;**\bower_components\**;bower_components\**;**\packages.lock.json;bin\Debug\/**;obj\Debug\/**;bin\/**;obj\/**;bin\Debug\net9.0\publish\/**;**/*.user;**/*.*proj;**/*.sln;**/*.slnx;**/*.vssscc;**/.DS_Store" (previous value: ";**\node_modules\**;node_modules\**;**\jspm_packages\**;jspm_packages\**;**\bower_components\**;bower_components\**;**\packages.lock.json;bin\Debug\/**;obj\Debug\/**;bin\/**;obj\/**;bin\Debug\net9.0\publish\/**;**/*.user;**/*.*proj;**/*.sln;**/*.slnx;**/*.vssscc") at C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.DefaultItems.targets (49,5)
+restore-diag.txt:155:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.targets(44,5): message : Property reassignment: $(_GenerateRuntimeConfigurationPropertyInputsCache)="C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\obj\Debug\net9.0\SkillBridge.Api.genruntimeconfig.cache" (previous value: "obj\Debug\net9.0\SkillBridge.Api.genruntimeconfig.cache") at C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.targets (44,5)
+restore-diag.txt:156:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.targets(46,5): message : Property reassignment: $(_GeneratePublishDependencyFilePropertyInputsCache)="C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\obj\Debug\net9.0\SkillBridge.Api.genpublishdeps.cache" (previous value: "obj\Debug\net9.0\SkillBridge.Api.genpublishdeps.cache") at C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.targets (46,5)
+restore-diag.txt:157:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.targets(48,5): message : Property reassignment: $(_GenerateSingleFileBundlePropertyInputsCache)="C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\obj\Debug\net9.0\SkillBridge.Api.genbundle.cache" (previous value: "obj\Debug\net9.0\SkillBridge.Api.genbundle.cache") at C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.targets (48,5)
+restore-diag.txt:304:                   C:\Program Files\dotnet\sdk\10.0.203\NuGet.Build.Tasks.Pack.targets(59,5): message : Property reassignment: $(GenerateNuspecDependsOn)="Build;_LoadPackInputItems; _GetTargetFrameworksOutput; _WalkEachTargetPerFramework; _GetPackageFiles; " (previous value: "_LoadPackInputItems; _GetTargetFrameworksOutput; _WalkEachTargetPerFramework; _GetPackageFiles; ") at C:\Program Files\dotnet\sdk\10.0.203\NuGet.Build.Tasks.Pack.targets (59,5)
+restore-diag.txt:320:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk.StaticWebAssets\targets\Microsoft.NET.Sdk.StaticWebAssets.targets(323,5): message :       _GetProjectReferenceTargetFrameworkProperties;
+restore-diag.txt:328:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk.StaticWebAssets\targets\Microsoft.NET.Sdk.StaticWebAssets.targets(323,5): message :       _GetProjectReferenceTargetFrameworkProperties;
+restore-diag.txt:333:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk.StaticWebAssets\targets\Microsoft.NET.Sdk.StaticWebAssets.Pack.targets(46,5): message :       Build;_LoadPackInputItems; _GetTargetFrameworksOutput; _WalkEachTargetPerFramework; _GetPackageFiles; ;
+restore-diag.txt:334:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk.StaticWebAssets\targets\Microsoft.NET.Sdk.StaticWebAssets.Pack.targets(46,5): message :     " (previous value: "Build;_LoadPackInputItems; _GetTargetFrameworksOutput; _WalkEachTargetPerFramework; _GetPackageFiles; ") at C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk.StaticWebAssets\targets\Microsoft.NET.Sdk.StaticWebAssets.Pack.targets (46,5)
+restore-diag.txt:453:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk.Razor\targets\Sdk.Razor.CurrentVersion.targets(230,5): message :       Build;_LoadPackInputItems; _GetTargetFrameworksOutput; _WalkEachTargetPerFramework; _GetPackageFiles; ;
+restore-diag.txt:457:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk.Razor\targets\Sdk.Razor.CurrentVersion.targets(230,5): message :       Build;_LoadPackInputItems; _GetTargetFrameworksOutput; _WalkEachTargetPerFramework; _GetPackageFiles; ;
+restore-diag.txt:507:                   Overriding target "GenerateSupportedTargetFrameworkAlias" in project "C:\Program Files\dotnet\sdk\10.0.203\Microsoft.Common.CurrentVersion.targets" with target "GenerateSupportedTargetFrameworkAlias" from project "C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.targets".
+restore-diag.txt:524:                   _ApiCompatValidatePackageSemaphoreFile = obj\Debug\net9.0\Microsoft.NET.ApiCompat.ValidatePackage.semaphore
+restore-diag.txt:593:                   _DesignerDepsFilePath = obj\Debug\net9.0\SkillBridge.Api.designer.deps.json
+restore-diag.txt:595:                   _DesignerRuntimeConfigFilePath = obj\Debug\net9.0\SkillBridge.Api.designer.runtimeconfig.json
+restore-diag.txt:646:                   _FirstTargetFrameworkToSupportAot = net7.0
+restore-diag.txt:647:                   _FirstTargetFrameworkToSupportSingleFile = net6.0
+restore-diag.txt:648:                   _FirstTargetFrameworkToSupportTrimming = net6.0
+restore-diag.txt:649:                   _FirstTargetFrameworkVersionToSupportAotAnalyzer = 7.0
+restore-diag.txt:650:                   _FirstTargetFrameworkVersionToSupportSingleFileAnalyzer = 6.0
+restore-diag.txt:651:                   _FirstTargetFrameworkVersionToSupportTrimAnalyzer = 6.0
+restore-diag.txt:652:                   _GenerateBindingRedirectsIntermediateAppConfig = obj\Debug\net9.0\SkillBridge.Api.dll.config
+restore-diag.txt:653:                   _GeneratePublishDependencyFilePropertyInputsCache = C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\obj\Debug\net9.0\SkillBridge.Api.genpublishdeps.cache
+restore-diag.txt:659:                   _GenerateRuntimeConfigurationPropertyInputsCache = C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\obj\Debug\net9.0\SkillBridge.Api.genruntimeconfig.cache
+restore-diag.txt:660:                   _GenerateSingleFileBundlePropertyInputsCache = C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\obj\Debug\net9.0\SkillBridge.Api.genbundle.cache
+restore-diag.txt:663:                   _GenerateSupportedRuntimeIntermediateAppConfig = obj\Debug\net9.0\SkillBridge.Api.dll.withSupportedRuntime.config
+restore-diag.txt:677:                   _MinimumNonEolSupportedNetCoreTargetFramework = net8.0
+restore-diag.txt:679:                   _MvcApplicationPartAttributeGeneratedFile = obj\Debug\net9.0\SkillBridge.Api.MvcApplicationPartsAssemblyInfo.cs
+restore-diag.txt:680:                   _MvcApplicationPartCacheFile = obj\Debug\net9.0\SkillBridge.Api.MvcApplicationPartsAssemblyInfo.cache
+restore-diag.txt:722:                   _PublishTaskAssemblyFullPath = C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk.Publish\targets\..\tools\net10.0\Microsoft.NET.Sdk.Publish.Tasks.dll
+restore-diag.txt:723:                   _PublishTaskFramework = net10.0
+restore-diag.txt:724:                   _PublishTasksDir = C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk.Publish\targets\..\tools\net10.0\
+restore-diag.txt:725:                   _RazorAssemblyInfo = obj\Debug\net9.0\SkillBridge.Api.RazorAssemblyInfo.cs
+restore-diag.txt:726:                   _RazorAssemblyInfoInputsCacheFile = obj\Debug\net9.0\SkillBridge.Api.RazorAssemblyInfo.cache
+restore-diag.txt:727:                   _RazorComponentDeclarationOutputPath = obj\Debug\net9.0\RazorDeclaration\
+restore-diag.txt:734:                   _RazorGenerateInputsHashFile = obj\Debug\net9.0\SkillBridge.Api.RazorCoreGenerate.cache
+restore-diag.txt:737:                   _RazorSdkTasksTFM = net10.0
+restore-diag.txt:739:                   _RazorTagHelperInputCache = obj\Debug\net9.0\SkillBridge.Api.TagHelpers.input.cache
+restore-diag.txt:740:                   _RazorTagHelperOutputCache = obj\Debug\net9.0\SkillBridge.Api.TagHelpers.output.cache
+restore-diag.txt:741:                   _RazorTargetAssemblyInfoInputsCacheFile = obj\Debug\net9.0\SkillBridge.Api.RazorTargetAssemblyInfo.cache
+restore-diag.txt:760:                   _StaticWebAssetsSdkTasksTFM = net10.0
+restore-diag.txt:761:                   _StaticWebAssetsSdkToolAssembly = C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk.StaticWebAssets\targets\..\tools\net10.0\Microsoft.NET.Sdk.StaticWebAssets.Tool.dll
+restore-diag.txt:764:                   _TargetFrameworkDirectories = 
+restore-diag.txt:765:                   _TargetFrameworkPath = net9.0\
+restore-diag.txt:766:                   _TargetFrameworkVersionValue = 0.0
+restore-diag.txt:767:                   _TargetFrameworkVersionWithoutV = 9.0
+restore-diag.txt:782:                   _UseAttributeForTargetFrameworkInfoPropertyNames = true
+restore-diag.txt:786:                   _WindowsDesktopSdkTargetFrameworkVersionFloor = 3.0
+restore-diag.txt:813:                   AppendTargetFrameworkToOutputPath = true
+restore-diag.txt:819:                   AssemblySearchPaths = {CandidateAssemblyFiles};{HintPathFromItem};{TargetFrameworkDirectory};{RawFileName}
+restore-diag.txt:856:                   BundledNETCoreAppTargetFrameworkVersion = 10.0
+restore-diag.txt:859:                   BundledNETStandardTargetFrameworkVersion = 2.1
+restore-diag.txt:861:                   CheckEolTargetFramework = true
+restore-diag.txt:873:                   ClickOncePublishDir = bin\Debug\net9.0\publish\
+restore-diag.txt:1058:                   ContainerCustomTasksAssembly = C:\Program Files\dotnet\sdk\10.0.203\Containers\build\..\tasks\net10.0\Microsoft.NET.Build.Containers.dll
+restore-diag.txt:1059:                   ContainerCustomTasksFolder = C:\Program Files\dotnet\sdk\10.0.203\Containers\build\..\tasks\net10.0\
+restore-diag.txt:1063:                   ContainerTaskFramework = net10.0
+restore-diag.txt:1065:                   ContentPreprocessorOutputDirectory = obj\Debug\net9.0\NuGet\
+restore-diag.txt:1180:                   DefaultItemExcludes = ;**\node_modules\**;node_modules\**;**\jspm_packages\**;jspm_packages\**;**\bower_components\**;bower_components\**;**\packages.lock.json;bin\Debug\/**;obj\Debug\/**;bin\/**;obj\/**;bin\Debug\net9.0\publish\/**;**/*.user;**/*.*proj;**/*.sln;**/*.slnx;**/*.vssscc;**/.DS_Store
+restore-diag.txt:1212:                   DesignTimeAssemblySearchPaths = {CandidateAssemblyFiles};{HintPathFromItem};{TargetFrameworkDirectory};{RawFileName}
+restore-diag.txt:1251:                   DotNetApiCompatTaskAssembly = C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\..\tools\net10.0\Microsoft.DotNet.ApiCompat.Task.dll
+restore-diag.txt:1252:                   DotnetCliToolTargetFramework = netcoreapp2.2
+restore-diag.txt:1308:                   Framework20Dir = @(_TargetFramework20DirectoryItem)
+restore-diag.txt:1309:                   Framework30Dir = @(_TargetFramework30DirectoryItem)
+restore-diag.txt:1310:                   Framework35Dir = @(_TargetFramework35DirectoryItem)
+restore-diag.txt:1311:                   Framework40Dir = @(_TargetFramework40DirectoryItem)
+restore-diag.txt:1312:                   FrameworkDir = @(_TargetFramework40DirectoryItem)
+restore-diag.txt:1315:                   FrameworkSDKDir = @(_TargetFrameworkSDKDirectoryItem)
+restore-diag.txt:1340:                   GeneratedAssemblyInfoFile = obj\Debug\net9.0\SkillBridge.Api.AssemblyInfo.cs
+restore-diag.txt:1342:                   GeneratedGlobalUsingsFile = obj\Debug\net9.0\SkillBridge.Api.GlobalUsings.g.cs
+restore-diag.txt:1367:                         Build;_LoadPackInputItems; _GetTargetFrameworksOutput; _WalkEachTargetPerFramework; _GetPackageFiles; ;
+restore-diag.txt:1404:                   GenerateTargetFrameworkAttribute = true
+restore-diag.txt:1412:                         _GetProjectReferenceTargetFrameworkProperties;
+restore-diag.txt:1416:                   GetReferenceNearestTargetFrameworkTaskSupportsTargetPlatformParameter = true
+restore-diag.txt:1455:                   InnerBuildProperty = TargetFramework
+restore-diag.txt:1456:                   InnerBuildPropertyValues = TargetFrameworks
+restore-diag.txt:1457:                   IntermediateOutputPath = obj\Debug\net9.0\
+restore-diag.txt:1474:                   MicrosoftNETBuildExtensionsTasksAssembly = C:\Program Files\dotnet\sdk\10.0.203\Microsoft\Microsoft.NET.Build.Extensions\\tools\net10.0\Microsoft.NET.Build.Extensions.Tasks.dll
+restore-diag.txt:1475:                   MicrosoftNETBuildTasksAssembly = C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\..\tools\net10.0\Microsoft.NET.Build.Tasks.dll
+restore-diag.txt:1476:                   MicrosoftNETBuildTasksDirectory = C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\..\tools\net10.0\
+restore-diag.txt:1478:                   MicrosoftNETBuildTasksTFM = net10.0
+restore-diag.txt:1547:                   OutDir = bin\Debug\net9.0\
+restore-diag.txt:1548:                   OutputPath = bin\Debug\net9.0\
+restore-diag.txt:1597:                         _GetProjectReferenceTargetFrameworkProperties;
+restore-diag.txt:1621:                   ProjectAssetsCacheFile = C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\obj\Debug\net9.0\SkillBridge.Api.assets.cache
+restore-diag.txt:1624:                   ProjectDepsFilePath = C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\bin\Debug\net9.0\SkillBridge.Api.deps.json
+restore-diag.txt:1629:                         {TargetFrameworkDirectory};
+restore-diag.txt:1632:                         C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\bin\Debug\net9.0\
+restore-diag.txt:1641:                   ProjectRuntimeConfigFilePath = C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\bin\Debug\net9.0\SkillBridge.Api.runtimeconfig.json
+restore-diag.txt:1665:                   PublishDir = bin\Debug\net9.0\publish\
+restore-diag.txt:1669:                   PublishIntermediateOutputPath = C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\obj\Debug\net9.0\PubTmp\Out\
+restore-diag.txt:1670:                   PublishIntermediateTempPath = C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\obj\Debug\net9.0\PubTmp\
+restore-diag.txt:1699:                   PublishUrl = bin\Debug\net9.0\publish\
+restore-diag.txt:1715:                   RazorGenerateIntermediateOutputPath = obj\Debug\net9.0\Razor\
+restore-diag.txt:1718:                   RazorSdkBuildTasksAssembly = C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk.Razor\targets\..\tasks\net10.0\Microsoft.NET.Sdk.Razor.Tasks.dll
+restore-diag.txt:1723:                   RazorTargetAssemblyInfo = obj\Debug\net9.0\SkillBridge.Api.RazorTargetAssemblyInfo.cs
+restore-diag.txt:1887:                   RunCommand = C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\bin\Debug\net9.0\SkillBridge.Api.exe
+restore-diag.txt:1950:                   StaticWebAssetsSdkBuildTasksAssembly = C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk.StaticWebAssets\targets\..\tasks\net10.0\Microsoft.NET.Sdk.StaticWebAssets.Tasks.dll
+restore-diag.txt:1962:                   TargetDir = C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\bin\Debug\net9.0\
+restore-diag.txt:1968:                   TargetFramework = net9.0
+restore-diag.txt:1969:                   TargetFrameworkDirectory = 
+restore-diag.txt:1970:                   TargetFrameworkIdentifier = .NETCoreApp
+restore-diag.txt:1971:                   TargetFrameworkMoniker = .NETCoreApp,Version=v9.0
+restore-diag.txt:1972:                   TargetFrameworkMonikerAssemblyAttributesPath = obj\Debug\net9.0\.NETCoreApp,Version=v9.0.AssemblyAttributes.cs
+restore-diag.txt:1973:                   TargetFrameworkMonikerDisplayName = .NET 9.0
+restore-diag.txt:1974:                   TargetFrameworkSDKToolsDirectory = 
+restore-diag.txt:1975:                   TargetFrameworkVersion = v9.0
+restore-diag.txt:1978:                   TargetPath = C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\bin\Debug\net9.0\SkillBridge.Api.dll
+restore-diag.txt:1984:                   TargetRefPath = C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\obj\Debug\net9.0\ref\SkillBridge.Api.dll
+restore-diag.txt:1993:                   UnsupportedTargetFrameworkVersion = 11.0
+restore-diag.txt:2049:                       bin\Debug\net9.0\SkillBridge.Api.dll.manifest
+restore-diag.txt:2061:                       obj\Debug\net9.0\SkillBridge.Api.pdb
+restore-diag.txt:2063:                       bin\Debug\net9.0\SkillBridge.Api.pdb
+restore-diag.txt:2065:                       obj\Debug\net9.0\SkillBridge.Api.dll
+restore-diag.txt:2067:                   _EolNetCoreTargetFrameworkVersions
+restore-diag.txt:2412:                       bin\Debug\net9.0\
+restore-diag.txt:2414:                       obj\Debug\net9.0\SkillBridge.Api.Views.pdb
+restore-diag.txt:2416:                       obj\Debug\net9.0\SkillBridge.Api.csproj.ResolveComReference.cache
+restore-diag.txt:2449:                       TargetFramework
+restore-diag.txt:2464:                       TargetFramework
+restore-diag.txt:2472:                   AdditionalTargetFrameworkInfoProperty
+restore-diag.txt:2488:                       bin\Debug\net9.0\SkillBridge.Api.dll.config
+restore-diag.txt:2490:                       obj\Debug\net9.0\SkillBridge.Api.dll.manifest
+restore-diag.txt:2493:                       C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\obj\Debug\net9.0\SkillBridge.Api.dll
+restore-diag.txt:2495:                           FinalOutputPath = C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\bin\Debug\net9.0\SkillBridge.Api.dll
+restore-diag.txt:2498:                       obj\Debug\net9.0\SkillBridge.Api.clsidmap
+restore-diag.txt:2516:                       TargetFramework
+restore-diag.txt:2517:                       TargetFrameworkIdentifier
+restore-diag.txt:2518:                       TargetFrameworkVersion
+restore-diag.txt:2531:                       C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\obj\Debug\net9.0\SkillBri.256F99E2.Up2Date
+restore-diag.txt:2533:                       C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\obj\Debug\net9.0\refint\
+restore-diag.txt:2534:                       obj\Debug\net9.0\ref
+restore-diag.txt:2536:                       C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\obj\Debug\net9.0\SkillBridge.Api.pdb
+restore-diag.txt:2537:                           FinalOutputPath = C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\bin\Debug\net9.0\SkillBridge.Api.pdb
+restore-diag.txt:2540:                       obj\Debug\net9.0\SkillBridge.Api.application
+restore-diag.txt:2552:                       C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\obj\Debug\net9.0\SkillBridge.Api.assets.cache
+restore-diag.txt:2567:                           TargetFrameworkVersion = 2.1
+restore-diag.txt:2571:                           TargetFrameworkVersion = 2.2
+restore-diag.txt:2575:                           TargetFrameworkVersion = 2.1
+restore-diag.txt:2579:                           TargetFrameworkVersion = 2.2
+restore-diag.txt:2583:                           TargetFrameworkVersion = 1.0
+restore-diag.txt:2587:                           TargetFrameworkVersion = 1.1
+restore-diag.txt:2591:                           TargetFrameworkVersion = 2.0
+restore-diag.txt:2595:                           TargetFrameworkVersion = 2.1
+restore-diag.txt:2599:                           TargetFrameworkVersion = 2.2
+restore-diag.txt:2601:                       obj\Debug\net9.0\SkillBridge.Api.dll
+restore-diag.txt:2603:                       obj\Debug\net9.0\refint\SkillBridge.Api.dll
+restore-diag.txt:2608:                           TargetFramework = net10.0
+restore-diag.txt:2614:                           TargetFramework = net9.0
+restore-diag.txt:2620:                           TargetFramework = net8.0
+restore-diag.txt:2626:                           TargetFramework = net7.0
+restore-diag.txt:2632:                           TargetFramework = net6.0
+restore-diag.txt:2637:                           TargetFramework = net5.0
+restore-diag.txt:2642:                           TargetFramework = netcoreapp3.1
+restore-diag.txt:2647:                           TargetFramework = netcoreapp3.0
+restore-diag.txt:2652:                           TargetFramework = net10.0
+restore-diag.txt:2657:                           TargetFramework = net10.0
+restore-diag.txt:2663:                           TargetFramework = net9.0
+restore-diag.txt:2668:                           TargetFramework = net8.0
+restore-diag.txt:2673:                           TargetFramework = net7.0
+restore-diag.txt:2678:                           TargetFramework = net6.0
+restore-diag.txt:2683:                           TargetFramework = net5.0
+restore-diag.txt:2688:                           TargetFramework = netcoreapp3.1
+restore-diag.txt:2697:                           TargetFramework = net10.0
+restore-diag.txt:2707:                           TargetFramework = net5.0
+restore-diag.txt:2716:                           TargetFramework = net6.0
+restore-diag.txt:2725:                           TargetFramework = netcoreapp3.0
+restore-diag.txt:2734:                           TargetFramework = net9.0
+restore-diag.txt:2744:                           TargetFramework = net7.0
+restore-diag.txt:2754:                           TargetFramework = net8.0
+restore-diag.txt:2764:                           TargetFramework = net10.0
+restore-diag.txt:2773:                           TargetFramework = netcoreapp3.0
+restore-diag.txt:2783:                           TargetFramework = netcoreapp3.1
+restore-diag.txt:2793:                           TargetFramework = net5.0
+restore-diag.txt:2803:                           TargetFramework = net7.0
+restore-diag.txt:2812:                           TargetFramework = net6.0
+restore-diag.txt:2821:                           TargetFramework = net8.0
+restore-diag.txt:2830:                           TargetFramework = net9.0
+restore-diag.txt:2839:                           TargetFramework = net8.0
+restore-diag.txt:2849:                           TargetFramework = net7.0
+restore-diag.txt:2859:                           TargetFramework = netcoreapp3.1
+restore-diag.txt:2869:                           TargetFramework = net6.0
+restore-diag.txt:2879:                           TargetFramework = net10.0
+restore-diag.txt:2889:                           TargetFramework = netcoreapp3.0
+restore-diag.txt:2899:                           TargetFramework = net9.0
+restore-diag.txt:2909:                           TargetFramework = net5.0
+restore-diag.txt:2919:                           TargetFramework = net6.0
+restore-diag.txt:2930:                           TargetFramework = net10.0
+restore-diag.txt:2941:                           TargetFramework = net5.0
+restore-diag.txt:2952:                           TargetFramework = netcoreapp3.1
+restore-diag.txt:2963:                           TargetFramework = net9.0
+restore-diag.txt:2974:                           TargetFramework = net7.0
+restore-diag.txt:2985:                           TargetFramework = netcoreapp3.0
+restore-diag.txt:2996:                           TargetFramework = net8.0
+restore-diag.txt:3007:                           TargetFramework = netcoreapp3.0
+restore-diag.txt:3018:                           TargetFramework = net8.0
+restore-diag.txt:3029:                           TargetFramework = net5.0
+restore-diag.txt:3040:                           TargetFramework = netcoreapp3.1
+restore-diag.txt:3051:                           TargetFramework = net9.0
+restore-diag.txt:3062:                           TargetFramework = net6.0
+restore-diag.txt:3073:                           TargetFramework = net7.0
+restore-diag.txt:3084:                           TargetFramework = net10.0
+restore-diag.txt:3095:                           TargetFramework = netstandard2.1
+restore-diag.txt:3102:                           TargetFramework = net10.0
+restore-diag.txt:3108:                           TargetFramework = net9.0
+restore-diag.txt:3113:                           TargetFramework = net8.0
+restore-diag.txt:3118:                           TargetFramework = net7.0
+restore-diag.txt:3123:                           TargetFramework = net10.0
+restore-diag.txt:3126:                           TargetFramework = net9.0
+restore-diag.txt:3129:                           TargetFramework = net8.0
+restore-diag.txt:3132:                           TargetFramework = net7.0
+restore-diag.txt:3135:                           TargetFramework = net6.0
+restore-diag.txt:3138:                           TargetFramework = net5.0
+restore-diag.txt:3141:                           TargetFramework = netcoreapp3.1
+restore-diag.txt:3144:                           TargetFramework = netcoreapp3.0
+restore-diag.txt:3148:                           TargetFramework = net10.0
+restore-diag.txt:3155:                           TargetFramework = net10.0
+restore-diag.txt:3162:                           TargetFramework = net9.0
+restore-diag.txt:3169:                           TargetFramework = net9.0
+restore-diag.txt:3176:                           TargetFramework = net8.0
+restore-diag.txt:3183:                           TargetFramework = net8.0
+restore-diag.txt:3190:                           TargetFramework = net7.0
+restore-diag.txt:3197:                           TargetFramework = net6.0
+restore-diag.txt:3205:                           TargetFramework = net10.0
+restore-diag.txt:3208:                           TargetFramework = net9.0
+restore-diag.txt:3211:                           TargetFramework = net8.0
+restore-diag.txt:3214:                           TargetFramework = net7.0
+restore-diag.txt:3217:                           TargetFramework = net6.0
+restore-diag.txt:3449:                       obj\Debug\net9.0\SkillBridge.Api.Views.dll
+restore-diag.txt:3451:                       obj\Debug\net9.0\SkillBridge.Api.X.manifest
+restore-diag.txt:3784:                   SupportedNETCoreAppTargetFramework
+restore-diag.txt:3793:                           Alias = net10.0
+restore-diag.txt:3823:                           Alias = net9.0
+restore-diag.txt:3824:                   SupportedNETFrameworkTargetFramework
+restore-diag.txt:3870:                   SupportedNETStandardTargetFramework
+restore-diag.txt:3902:                   SupportedTargetFramework
+restore-diag.txt:3911:                           Alias = net10.0
+restore-diag.txt:3941:                           Alias = net9.0
+restore-diag.txt:4137:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.props(91,5): message : Property reassignment: $(AssemblySearchPaths)="{CandidateAssemblyFiles};{HintPathFromItem};{TargetFrameworkDirectory}" (previous value: "{CandidateAssemblyFiles};{HintPathFromItem}") at C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.props (91,5)
+restore-diag.txt:4138:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.props(92,5): message : Property reassignment: $(AssemblySearchPaths)="{CandidateAssemblyFiles};{HintPathFromItem};{TargetFrameworkDirectory};{RawFileName}" (previous value: "{CandidateAssemblyFiles};{HintPathFromItem};{TargetFrameworkDirectory}") at C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.props (92,5)
+restore-diag.txt:4144:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.TargetFrameworkInference.targets(81,5): message : Property reassignment: $(TargetPlatformVersion)="" (previous value: "0.0") at C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.TargetFrameworkInference.targets (81,5)
+restore-diag.txt:4147:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.DefaultOutputPaths.targets(142,5): message : Property reassignment: $(OutputPath)="bin\Debug\net9.0\" (previous value: "bin\Debug\") at C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.DefaultOutputPaths.targets (142,5)
+restore-diag.txt:4148:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.DefaultOutputPaths.targets(147,5): message : Property reassignment: $(IntermediateOutputPath)="obj\Debug\net9.0\" (previous value: "obj\Debug\") at C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.DefaultOutputPaths.targets (147,5)
+restore-diag.txt:4167:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.PackageDependencyResolution.targets(29,5): message : Property reassignment: $(ProjectAssetsCacheFile)="C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\obj\Debug\net9.0\SkillBridge.Api.assets.cache" (previous value: "obj\Debug\net9.0\SkillBridge.Api.assets.cache") at C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.PackageDependencyResolution.targets (29,5)
+restore-diag.txt:4206:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.DefaultItems.targets(41,5): message : Property reassignment: $(DefaultItemExcludes)=";**\node_modules\**;node_modules\**;**\jspm_packages\**;jspm_packages\**;**\bower_components\**;bower_components\**;**\packages.lock.json;bin\Debug\/**;obj\Debug\/**;bin\/**;obj\/**;bin\Debug\net9.0\publish\/**" (previous value: ";**\node_modules\**;node_modules\**;**\jspm_packages\**;jspm_packages\**;**\bower_components\**;bower_components\**;**\packages.lock.json;bin\Debug\/**;obj\Debug\/**;bin\/**;obj\/**") at C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.DefaultItems.targets (41,5)
+restore-diag.txt:4207:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.DefaultItems.targets(44,5): message : Property reassignment: $(DefaultItemExcludes)=";**\node_modules\**;node_modules\**;**\jspm_packages\**;jspm_packages\**;**\bower_components\**;bower_components\**;**\packages.lock.json;bin\Debug\/**;obj\Debug\/**;bin\/**;obj\/**;bin\Debug\net9.0\publish\/**;**/*.user" (previous value: ";**\node_modules\**;node_modules\**;**\jspm_packages\**;jspm_packages\**;**\bower_components\**;bower_components\**;**\packages.lock.json;bin\Debug\/**;obj\Debug\/**;bin\/**;obj\/**;bin\Debug\net9.0\publish\/**") at C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.DefaultItems.targets (44,5)
+restore-diag.txt:4208:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.DefaultItems.targets(45,5): message : Property reassignment: $(DefaultItemExcludes)=";**\node_modules\**;node_modules\**;**\jspm_packages\**;jspm_packages\**;**\bower_components\**;bower_components\**;**\packages.lock.json;bin\Debug\/**;obj\Debug\/**;bin\/**;obj\/**;bin\Debug\net9.0\publish\/**;**/*.user;**/*.*proj" (previous value: ";**\node_modules\**;node_modules\**;**\jspm_packages\**;jspm_packages\**;**\bower_components\**;bower_components\**;**\packages.lock.json;bin\Debug\/**;obj\Debug\/**;bin\/**;obj\/**;bin\Debug\net9.0\publish\/**;**/*.user") at C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.DefaultItems.targets (45,5)
+restore-diag.txt:4209:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.DefaultItems.targets(46,5): message : Property reassignment: $(DefaultItemExcludes)=";**\node_modules\**;node_modules\**;**\jspm_packages\**;jspm_packages\**;**\bower_components\**;bower_components\**;**\packages.lock.json;bin\Debug\/**;obj\Debug\/**;bin\/**;obj\/**;bin\Debug\net9.0\publish\/**;**/*.user;**/*.*proj;**/*.sln" (previous value: ";**\node_modules\**;node_modules\**;**\jspm_packages\**;jspm_packages\**;**\bower_components\**;bower_components\**;**\packages.lock.json;bin\Debug\/**;obj\Debug\/**;bin\/**;obj\/**;bin\Debug\net9.0\publish\/**;**/*.user;**/*.*proj") at C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.DefaultItems.targets (46,5)
+restore-diag.txt:4210:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.DefaultItems.targets(47,5): message : Property reassignment: $(DefaultItemExcludes)=";**\node_modules\**;node_modules\**;**\jspm_packages\**;jspm_packages\**;**\bower_components\**;bower_components\**;**\packages.lock.json;bin\Debug\/**;obj\Debug\/**;bin\/**;obj\/**;bin\Debug\net9.0\publish\/**;**/*.user;**/*.*proj;**/*.sln;**/*.slnx" (previous value: ";**\node_modules\**;node_modules\**;**\jspm_packages\**;jspm_packages\**;**\bower_components\**;bower_components\**;**\packages.lock.json;bin\Debug\/**;obj\Debug\/**;bin\/**;obj\/**;bin\Debug\net9.0\publish\/**;**/*.user;**/*.*proj;**/*.sln") at C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.DefaultItems.targets (47,5)
+restore-diag.txt:4211:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.DefaultItems.targets(48,5): message : Property reassignment: $(DefaultItemExcludes)=";**\node_modules\**;node_modules\**;**\jspm_packages\**;jspm_packages\**;**\bower_components\**;bower_components\**;**\packages.lock.json;bin\Debug\/**;obj\Debug\/**;bin\/**;obj\/**;bin\Debug\net9.0\publish\/**;**/*.user;**/*.*proj;**/*.sln;**/*.slnx;**/*.vssscc" (previous value: ";**\node_modules\**;node_modules\**;**\jspm_packages\**;jspm_packages\**;**\bower_components\**;bower_components\**;**\packages.lock.json;bin\Debug\/**;obj\Debug\/**;bin\/**;obj\/**;bin\Debug\net9.0\publish\/**;**/*.user;**/*.*proj;**/*.sln;**/*.slnx") at C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.DefaultItems.targets (48,5)
+restore-diag.txt:4212:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.DefaultItems.targets(49,5): message : Property reassignment: $(DefaultItemExcludes)=";**\node_modules\**;node_modules\**;**\jspm_packages\**;jspm_packages\**;**\bower_components\**;bower_components\**;**\packages.lock.json;bin\Debug\/**;obj\Debug\/**;bin\/**;obj\/**;bin\Debug\net9.0\publish\/**;**/*.user;**/*.*proj;**/*.sln;**/*.slnx;**/*.vssscc;**/.DS_Store" (previous value: ";**\node_modules\**;node_modules\**;**\jspm_packages\**;jspm_packages\**;**\bower_components\**;bower_components\**;**\packages.lock.json;bin\Debug\/**;obj\Debug\/**;bin\/**;obj\/**;bin\Debug\net9.0\publish\/**;**/*.user;**/*.*proj;**/*.sln;**/*.slnx;**/*.vssscc") at C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.DefaultItems.targets (49,5)
+restore-diag.txt:4241:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.targets(44,5): message : Property reassignment: $(_GenerateRuntimeConfigurationPropertyInputsCache)="C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\obj\Debug\net9.0\SkillBridge.Api.genruntimeconfig.cache" (previous value: "obj\Debug\net9.0\SkillBridge.Api.genruntimeconfig.cache") at C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.targets (44,5)
+restore-diag.txt:4242:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.targets(46,5): message : Property reassignment: $(_GeneratePublishDependencyFilePropertyInputsCache)="C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\obj\Debug\net9.0\SkillBridge.Api.genpublishdeps.cache" (previous value: "obj\Debug\net9.0\SkillBridge.Api.genpublishdeps.cache") at C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.targets (46,5)
+restore-diag.txt:4243:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.targets(48,5): message : Property reassignment: $(_GenerateSingleFileBundlePropertyInputsCache)="C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\obj\Debug\net9.0\SkillBridge.Api.genbundle.cache" (previous value: "obj\Debug\net9.0\SkillBridge.Api.genbundle.cache") at C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.targets (48,5)
+restore-diag.txt:4390:                   C:\Program Files\dotnet\sdk\10.0.203\NuGet.Build.Tasks.Pack.targets(59,5): message : Property reassignment: $(GenerateNuspecDependsOn)="Build;_LoadPackInputItems; _GetTargetFrameworksOutput; _WalkEachTargetPerFramework; _GetPackageFiles; " (previous value: "_LoadPackInputItems; _GetTargetFrameworksOutput; _WalkEachTargetPerFramework; _GetPackageFiles; ") at C:\Program Files\dotnet\sdk\10.0.203\NuGet.Build.Tasks.Pack.targets (59,5)
+restore-diag.txt:4406:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk.StaticWebAssets\targets\Microsoft.NET.Sdk.StaticWebAssets.targets(323,5): message :       _GetProjectReferenceTargetFrameworkProperties;
+restore-diag.txt:4414:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk.StaticWebAssets\targets\Microsoft.NET.Sdk.StaticWebAssets.targets(323,5): message :       _GetProjectReferenceTargetFrameworkProperties;
+restore-diag.txt:4419:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk.StaticWebAssets\targets\Microsoft.NET.Sdk.StaticWebAssets.Pack.targets(46,5): message :       Build;_LoadPackInputItems; _GetTargetFrameworksOutput; _WalkEachTargetPerFramework; _GetPackageFiles; ;
+restore-diag.txt:4420:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk.StaticWebAssets\targets\Microsoft.NET.Sdk.StaticWebAssets.Pack.targets(46,5): message :     " (previous value: "Build;_LoadPackInputItems; _GetTargetFrameworksOutput; _WalkEachTargetPerFramework; _GetPackageFiles; ") at C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk.StaticWebAssets\targets\Microsoft.NET.Sdk.StaticWebAssets.Pack.targets (46,5)
+restore-diag.txt:4538:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk.Razor\targets\Sdk.Razor.CurrentVersion.targets(230,5): message :       Build;_LoadPackInputItems; _GetTargetFrameworksOutput; _WalkEachTargetPerFramework; _GetPackageFiles; ;
+restore-diag.txt:4542:                   C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk.Razor\targets\Sdk.Razor.CurrentVersion.targets(230,5): message :       Build;_LoadPackInputItems; _GetTargetFrameworksOutput; _WalkEachTargetPerFramework; _GetPackageFiles; ;
+restore-diag.txt:4590:                   Overriding target "GenerateSupportedTargetFrameworkAlias" in project "C:\Program Files\dotnet\sdk\10.0.203\Microsoft.Common.CurrentVersion.targets" with target "GenerateSupportedTargetFrameworkAlias" from project "C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.Sdk.targets".
+restore-diag.txt:4607:                   _ApiCompatValidatePackageSemaphoreFile = obj\Debug\net9.0\Microsoft.NET.ApiCompat.ValidatePackage.semaphore
+restore-diag.txt:4676:                   _DesignerDepsFilePath = obj\Debug\net9.0\SkillBridge.Api.designer.deps.json
+restore-diag.txt:4678:                   _DesignerRuntimeConfigFilePath = obj\Debug\net9.0\SkillBridge.Api.designer.runtimeconfig.json
+restore-diag.txt:4729:                   _FirstTargetFrameworkToSupportAot = net7.0
+restore-diag.txt:4730:                   _FirstTargetFrameworkToSupportSingleFile = net6.0
+restore-diag.txt:4731:                   _FirstTargetFrameworkToSupportTrimming = net6.0
+restore-diag.txt:4732:                   _FirstTargetFrameworkVersionToSupportAotAnalyzer = 7.0
+restore-diag.txt:4733:                   _FirstTargetFrameworkVersionToSupportSingleFileAnalyzer = 6.0
+restore-diag.txt:4734:                   _FirstTargetFrameworkVersionToSupportTrimAnalyzer = 6.0
+restore-diag.txt:4735:                   _GenerateBindingRedirectsIntermediateAppConfig = obj\Debug\net9.0\SkillBridge.Api.dll.config
+restore-diag.txt:4736:                   _GeneratePublishDependencyFilePropertyInputsCache = C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\obj\Debug\net9.0\SkillBridge.Api.genpublishdeps.cache
+restore-diag.txt:4742:                   _GenerateRuntimeConfigurationPropertyInputsCache = C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\obj\Debug\net9.0\SkillBridge.Api.genruntimeconfig.cache
+restore-diag.txt:4743:                   _GenerateSingleFileBundlePropertyInputsCache = C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\obj\Debug\net9.0\SkillBridge.Api.genbundle.cache
+restore-diag.txt:4746:                   _GenerateSupportedRuntimeIntermediateAppConfig = obj\Debug\net9.0\SkillBridge.Api.dll.withSupportedRuntime.config
+restore-diag.txt:4760:                   _MinimumNonEolSupportedNetCoreTargetFramework = net8.0
+restore-diag.txt:4762:                   _MvcApplicationPartAttributeGeneratedFile = obj\Debug\net9.0\SkillBridge.Api.MvcApplicationPartsAssemblyInfo.cs
+restore-diag.txt:4763:                   _MvcApplicationPartCacheFile = obj\Debug\net9.0\SkillBridge.Api.MvcApplicationPartsAssemblyInfo.cache
+restore-diag.txt:4805:                   _PublishTaskAssemblyFullPath = C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk.Publish\targets\..\tools\net10.0\Microsoft.NET.Sdk.Publish.Tasks.dll
+restore-diag.txt:4806:                   _PublishTaskFramework = net10.0
+restore-diag.txt:4807:                   _PublishTasksDir = C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk.Publish\targets\..\tools\net10.0\
+restore-diag.txt:4808:                   _RazorAssemblyInfo = obj\Debug\net9.0\SkillBridge.Api.RazorAssemblyInfo.cs
+restore-diag.txt:4809:                   _RazorAssemblyInfoInputsCacheFile = obj\Debug\net9.0\SkillBridge.Api.RazorAssemblyInfo.cache
+restore-diag.txt:4810:                   _RazorComponentDeclarationOutputPath = obj\Debug\net9.0\RazorDeclaration\
+restore-diag.txt:4817:                   _RazorGenerateInputsHashFile = obj\Debug\net9.0\SkillBridge.Api.RazorCoreGenerate.cache
+restore-diag.txt:4820:                   _RazorSdkTasksTFM = net10.0
+restore-diag.txt:4822:                   _RazorTagHelperInputCache = obj\Debug\net9.0\SkillBridge.Api.TagHelpers.input.cache
+restore-diag.txt:4823:                   _RazorTagHelperOutputCache = obj\Debug\net9.0\SkillBridge.Api.TagHelpers.output.cache
+restore-diag.txt:4824:                   _RazorTargetAssemblyInfoInputsCacheFile = obj\Debug\net9.0\SkillBridge.Api.RazorTargetAssemblyInfo.cache
+restore-diag.txt:4843:                   _StaticWebAssetsSdkTasksTFM = net10.0
+restore-diag.txt:4844:                   _StaticWebAssetsSdkToolAssembly = C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk.StaticWebAssets\targets\..\tools\net10.0\Microsoft.NET.Sdk.StaticWebAssets.Tool.dll
+restore-diag.txt:4847:                   _TargetFrameworkDirectories = 
+restore-diag.txt:4848:                   _TargetFrameworkPath = net9.0\
+restore-diag.txt:4849:                   _TargetFrameworkVersionValue = 0.0
+restore-diag.txt:4850:                   _TargetFrameworkVersionWithoutV = 9.0
+restore-diag.txt:4865:                   _UseAttributeForTargetFrameworkInfoPropertyNames = true
+restore-diag.txt:4869:                   _WindowsDesktopSdkTargetFrameworkVersionFloor = 3.0
+restore-diag.txt:4896:                   AppendTargetFrameworkToOutputPath = true
+restore-diag.txt:4902:                   AssemblySearchPaths = {CandidateAssemblyFiles};{HintPathFromItem};{TargetFrameworkDirectory};{RawFileName}
+restore-diag.txt:4939:                   BundledNETCoreAppTargetFrameworkVersion = 10.0
+restore-diag.txt:4942:                   BundledNETStandardTargetFrameworkVersion = 2.1
+restore-diag.txt:4944:                   CheckEolTargetFramework = true
+restore-diag.txt:4956:                   ClickOncePublishDir = bin\Debug\net9.0\publish\
+restore-diag.txt:5141:                   ContainerCustomTasksAssembly = C:\Program Files\dotnet\sdk\10.0.203\Containers\build\..\tasks\net10.0\Microsoft.NET.Build.Containers.dll
+restore-diag.txt:5142:                   ContainerCustomTasksFolder = C:\Program Files\dotnet\sdk\10.0.203\Containers\build\..\tasks\net10.0\
+restore-diag.txt:5146:                   ContainerTaskFramework = net10.0
+restore-diag.txt:5148:                   ContentPreprocessorOutputDirectory = obj\Debug\net9.0\NuGet\
+restore-diag.txt:5263:                   DefaultItemExcludes = ;**\node_modules\**;node_modules\**;**\jspm_packages\**;jspm_packages\**;**\bower_components\**;bower_components\**;**\packages.lock.json;bin\Debug\/**;obj\Debug\/**;bin\/**;obj\/**;bin\Debug\net9.0\publish\/**;**/*.user;**/*.*proj;**/*.sln;**/*.slnx;**/*.vssscc;**/.DS_Store
+restore-diag.txt:5295:                   DesignTimeAssemblySearchPaths = {CandidateAssemblyFiles};{HintPathFromItem};{TargetFrameworkDirectory};{RawFileName}
+restore-diag.txt:5334:                   DotNetApiCompatTaskAssembly = C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\..\tools\net10.0\Microsoft.DotNet.ApiCompat.Task.dll
+restore-diag.txt:5335:                   DotnetCliToolTargetFramework = netcoreapp2.2
+restore-diag.txt:5392:                   Framework20Dir = @(_TargetFramework20DirectoryItem)
+restore-diag.txt:5393:                   Framework30Dir = @(_TargetFramework30DirectoryItem)
+restore-diag.txt:5394:                   Framework35Dir = @(_TargetFramework35DirectoryItem)
+restore-diag.txt:5395:                   Framework40Dir = @(_TargetFramework40DirectoryItem)
+restore-diag.txt:5396:                   FrameworkDir = @(_TargetFramework40DirectoryItem)
+restore-diag.txt:5399:                   FrameworkSDKDir = @(_TargetFrameworkSDKDirectoryItem)
+restore-diag.txt:5424:                   GeneratedAssemblyInfoFile = obj\Debug\net9.0\SkillBridge.Api.AssemblyInfo.cs
+restore-diag.txt:5426:                   GeneratedGlobalUsingsFile = obj\Debug\net9.0\SkillBridge.Api.GlobalUsings.g.cs
+restore-diag.txt:5451:                         Build;_LoadPackInputItems; _GetTargetFrameworksOutput; _WalkEachTargetPerFramework; _GetPackageFiles; ;
+restore-diag.txt:5488:                   GenerateTargetFrameworkAttribute = true
+restore-diag.txt:5496:                         _GetProjectReferenceTargetFrameworkProperties;
+restore-diag.txt:5500:                   GetReferenceNearestTargetFrameworkTaskSupportsTargetPlatformParameter = true
+restore-diag.txt:5539:                   InnerBuildProperty = TargetFramework
+restore-diag.txt:5540:                   InnerBuildPropertyValues = TargetFrameworks
+restore-diag.txt:5541:                   IntermediateOutputPath = obj\Debug\net9.0\
+restore-diag.txt:5558:                   MicrosoftNETBuildExtensionsTasksAssembly = C:\Program Files\dotnet\sdk\10.0.203\Microsoft\Microsoft.NET.Build.Extensions\\tools\net10.0\Microsoft.NET.Build.Extensions.Tasks.dll
+restore-diag.txt:5559:                   MicrosoftNETBuildTasksAssembly = C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\..\tools\net10.0\Microsoft.NET.Build.Tasks.dll
+restore-diag.txt:5560:                   MicrosoftNETBuildTasksDirectory = C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\..\tools\net10.0\
+restore-diag.txt:5562:                   MicrosoftNETBuildTasksTFM = net10.0
+restore-diag.txt:5631:                   OutDir = bin\Debug\net9.0\
+restore-diag.txt:5632:                   OutputPath = bin\Debug\net9.0\
+restore-diag.txt:5681:                         _GetProjectReferenceTargetFrameworkProperties;
+restore-diag.txt:5705:                   ProjectAssetsCacheFile = C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\obj\Debug\net9.0\SkillBridge.Api.assets.cache
+restore-diag.txt:5708:                   ProjectDepsFilePath = C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\bin\Debug\net9.0\SkillBridge.Api.deps.json
+restore-diag.txt:5713:                         {TargetFrameworkDirectory};
+restore-diag.txt:5716:                         C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\bin\Debug\net9.0\
+restore-diag.txt:5725:                   ProjectRuntimeConfigFilePath = C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\bin\Debug\net9.0\SkillBridge.Api.runtimeconfig.json
+restore-diag.txt:5749:                   PublishDir = bin\Debug\net9.0\publish\
+restore-diag.txt:5753:                   PublishIntermediateOutputPath = C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\obj\Debug\net9.0\PubTmp\Out\
+restore-diag.txt:5754:                   PublishIntermediateTempPath = C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\obj\Debug\net9.0\PubTmp\
+restore-diag.txt:5783:                   PublishUrl = bin\Debug\net9.0\publish\
+restore-diag.txt:5799:                   RazorGenerateIntermediateOutputPath = obj\Debug\net9.0\Razor\
+restore-diag.txt:5802:                   RazorSdkBuildTasksAssembly = C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk.Razor\targets\..\tasks\net10.0\Microsoft.NET.Sdk.Razor.Tasks.dll
+restore-diag.txt:5807:                   RazorTargetAssemblyInfo = obj\Debug\net9.0\SkillBridge.Api.RazorTargetAssemblyInfo.cs
+restore-diag.txt:5971:                   RunCommand = C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\bin\Debug\net9.0\SkillBridge.Api.exe
+restore-diag.txt:6034:                   StaticWebAssetsSdkBuildTasksAssembly = C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk.StaticWebAssets\targets\..\tasks\net10.0\Microsoft.NET.Sdk.StaticWebAssets.Tasks.dll
+restore-diag.txt:6046:                   TargetDir = C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\bin\Debug\net9.0\
+restore-diag.txt:6052:                   TargetFramework = net9.0
+restore-diag.txt:6053:                   TargetFrameworkDirectory = 
+restore-diag.txt:6054:                   TargetFrameworkIdentifier = .NETCoreApp
+restore-diag.txt:6055:                   TargetFrameworkMoniker = .NETCoreApp,Version=v9.0
+restore-diag.txt:6056:                   TargetFrameworkMonikerAssemblyAttributesPath = obj\Debug\net9.0\.NETCoreApp,Version=v9.0.AssemblyAttributes.cs
+restore-diag.txt:6057:                   TargetFrameworkMonikerDisplayName = .NET 9.0
+restore-diag.txt:6058:                   TargetFrameworkSDKToolsDirectory = 
+restore-diag.txt:6059:                   TargetFrameworkVersion = v9.0
+restore-diag.txt:6062:                   TargetPath = C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\bin\Debug\net9.0\SkillBridge.Api.dll
+restore-diag.txt:6068:                   TargetRefPath = C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\obj\Debug\net9.0\ref\SkillBridge.Api.dll
+restore-diag.txt:6077:                   UnsupportedTargetFrameworkVersion = 11.0
+restore-diag.txt:6133:                       bin\Debug\net9.0\SkillBridge.Api.dll.manifest
+restore-diag.txt:6145:                       obj\Debug\net9.0\SkillBridge.Api.pdb
+restore-diag.txt:6147:                       bin\Debug\net9.0\SkillBridge.Api.pdb
+restore-diag.txt:6149:                       obj\Debug\net9.0\SkillBridge.Api.dll
+restore-diag.txt:6151:                   _EolNetCoreTargetFrameworkVersions
+restore-diag.txt:6498:                       bin\Debug\net9.0\
+restore-diag.txt:6500:                       obj\Debug\net9.0\SkillBridge.Api.Views.pdb
+restore-diag.txt:6502:                       obj\Debug\net9.0\SkillBridge.Api.csproj.ResolveComReference.cache
+restore-diag.txt:6537:                       TargetFramework
+restore-diag.txt:6552:                       TargetFramework
+restore-diag.txt:6562:                   AdditionalTargetFrameworkInfoProperty
+restore-diag.txt:6578:                       bin\Debug\net9.0\SkillBridge.Api.dll.config
+restore-diag.txt:6580:                       obj\Debug\net9.0\SkillBridge.Api.dll.manifest
+restore-diag.txt:6583:                       C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\obj\Debug\net9.0\SkillBridge.Api.dll
+restore-diag.txt:6585:                           FinalOutputPath = C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\bin\Debug\net9.0\SkillBridge.Api.dll
+restore-diag.txt:6588:                       obj\Debug\net9.0\SkillBridge.Api.clsidmap
+restore-diag.txt:6606:                       TargetFramework
+restore-diag.txt:6607:                       TargetFrameworkIdentifier
+restore-diag.txt:6608:                       TargetFrameworkVersion
+restore-diag.txt:6621:                       C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\obj\Debug\net9.0\SkillBri.256F99E2.Up2Date
+restore-diag.txt:6623:                       C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\obj\Debug\net9.0\refint\
+restore-diag.txt:6624:                       obj\Debug\net9.0\ref
+restore-diag.txt:6626:                       C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\obj\Debug\net9.0\SkillBridge.Api.pdb
+restore-diag.txt:6627:                           FinalOutputPath = C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\bin\Debug\net9.0\SkillBridge.Api.pdb
+restore-diag.txt:6630:                       obj\Debug\net9.0\SkillBridge.Api.application
+restore-diag.txt:6642:                       C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\obj\Debug\net9.0\SkillBridge.Api.assets.cache
+restore-diag.txt:6657:                           TargetFrameworkVersion = 2.1
+restore-diag.txt:6661:                           TargetFrameworkVersion = 2.2
+restore-diag.txt:6665:                           TargetFrameworkVersion = 2.1
+restore-diag.txt:6669:                           TargetFrameworkVersion = 2.2
+restore-diag.txt:6673:                           TargetFrameworkVersion = 1.0
+restore-diag.txt:6677:                           TargetFrameworkVersion = 1.1
+restore-diag.txt:6681:                           TargetFrameworkVersion = 2.0
+restore-diag.txt:6685:                           TargetFrameworkVersion = 2.1
+restore-diag.txt:6689:                           TargetFrameworkVersion = 2.2
+restore-diag.txt:6691:                       obj\Debug\net9.0\SkillBridge.Api.dll
+restore-diag.txt:6693:                       obj\Debug\net9.0\refint\SkillBridge.Api.dll
+restore-diag.txt:6698:                           TargetFramework = net10.0
+restore-diag.txt:6704:                           TargetFramework = net9.0
+restore-diag.txt:6710:                           TargetFramework = net8.0
+restore-diag.txt:6716:                           TargetFramework = net7.0
+restore-diag.txt:6722:                           TargetFramework = net6.0
+restore-diag.txt:6727:                           TargetFramework = net5.0
+restore-diag.txt:6732:                           TargetFramework = netcoreapp3.1
+restore-diag.txt:6737:                           TargetFramework = netcoreapp3.0
+restore-diag.txt:6742:                           TargetFramework = net10.0
+restore-diag.txt:6747:                           TargetFramework = net10.0
+restore-diag.txt:6753:                           TargetFramework = net9.0
+restore-diag.txt:6758:                           TargetFramework = net8.0
+restore-diag.txt:6763:                           TargetFramework = net7.0
+restore-diag.txt:6768:                           TargetFramework = net6.0
+restore-diag.txt:6773:                           TargetFramework = net5.0
+restore-diag.txt:6778:                           TargetFramework = netcoreapp3.1
+restore-diag.txt:6787:                           TargetFramework = net10.0
+restore-diag.txt:6797:                           TargetFramework = net5.0
+restore-diag.txt:6806:                           TargetFramework = net6.0
+restore-diag.txt:6815:                           TargetFramework = netcoreapp3.0
+restore-diag.txt:6824:                           TargetFramework = net9.0
+restore-diag.txt:6834:                           TargetFramework = net7.0
+restore-diag.txt:6844:                           TargetFramework = net8.0
+restore-diag.txt:6854:                           TargetFramework = net10.0
+restore-diag.txt:6863:                           TargetFramework = netcoreapp3.0
+restore-diag.txt:6873:                           TargetFramework = netcoreapp3.1
+restore-diag.txt:6883:                           TargetFramework = net5.0
+restore-diag.txt:6893:                           TargetFramework = net7.0
+restore-diag.txt:6902:                           TargetFramework = net6.0
+restore-diag.txt:6911:                           TargetFramework = net8.0
+restore-diag.txt:6920:                           TargetFramework = net9.0
+restore-diag.txt:6929:                           TargetFramework = net8.0
+restore-diag.txt:6939:                           TargetFramework = net7.0
+restore-diag.txt:6949:                           TargetFramework = netcoreapp3.1
+restore-diag.txt:6959:                           TargetFramework = net6.0
+restore-diag.txt:6969:                           TargetFramework = net10.0
+restore-diag.txt:6979:                           TargetFramework = netcoreapp3.0
+restore-diag.txt:6989:                           TargetFramework = net9.0
+restore-diag.txt:6999:                           TargetFramework = net5.0
+restore-diag.txt:7009:                           TargetFramework = net6.0
+restore-diag.txt:7020:                           TargetFramework = net10.0
+restore-diag.txt:7031:                           TargetFramework = net5.0
+restore-diag.txt:7042:                           TargetFramework = netcoreapp3.1
+restore-diag.txt:7053:                           TargetFramework = net9.0
+restore-diag.txt:7064:                           TargetFramework = net7.0
+restore-diag.txt:7075:                           TargetFramework = netcoreapp3.0
+restore-diag.txt:7086:                           TargetFramework = net8.0
+restore-diag.txt:7097:                           TargetFramework = netcoreapp3.0
+restore-diag.txt:7108:                           TargetFramework = net8.0
+restore-diag.txt:7119:                           TargetFramework = net5.0
+restore-diag.txt:7130:                           TargetFramework = netcoreapp3.1
+restore-diag.txt:7141:                           TargetFramework = net9.0
+restore-diag.txt:7152:                           TargetFramework = net6.0
+restore-diag.txt:7163:                           TargetFramework = net7.0
+restore-diag.txt:7174:                           TargetFramework = net10.0
+restore-diag.txt:7185:                           TargetFramework = netstandard2.1
+restore-diag.txt:7192:                           TargetFramework = net10.0
+restore-diag.txt:7198:                           TargetFramework = net9.0
+restore-diag.txt:7203:                           TargetFramework = net8.0
+restore-diag.txt:7208:                           TargetFramework = net7.0
+restore-diag.txt:7213:                           TargetFramework = net10.0
+restore-diag.txt:7216:                           TargetFramework = net9.0
+restore-diag.txt:7219:                           TargetFramework = net8.0
+restore-diag.txt:7222:                           TargetFramework = net7.0
+restore-diag.txt:7225:                           TargetFramework = net6.0
+restore-diag.txt:7228:                           TargetFramework = net5.0
+restore-diag.txt:7231:                           TargetFramework = netcoreapp3.1
+restore-diag.txt:7234:                           TargetFramework = netcoreapp3.0
+restore-diag.txt:7238:                           TargetFramework = net10.0
+restore-diag.txt:7245:                           TargetFramework = net10.0
+restore-diag.txt:7252:                           TargetFramework = net9.0
+restore-diag.txt:7259:                           TargetFramework = net9.0
+restore-diag.txt:7266:                           TargetFramework = net8.0
+restore-diag.txt:7273:                           TargetFramework = net8.0
+restore-diag.txt:7280:                           TargetFramework = net7.0
+restore-diag.txt:7287:                           TargetFramework = net6.0
+restore-diag.txt:7295:                           TargetFramework = net10.0
+restore-diag.txt:7298:                           TargetFramework = net9.0
+restore-diag.txt:7301:                           TargetFramework = net8.0
+restore-diag.txt:7304:                           TargetFramework = net7.0
+restore-diag.txt:7307:                           TargetFramework = net6.0
+restore-diag.txt:7539:                       obj\Debug\net9.0\SkillBridge.Api.Views.dll
+restore-diag.txt:7541:                       obj\Debug\net9.0\SkillBridge.Api.X.manifest
+restore-diag.txt:7872:                   SupportedNETCoreAppTargetFramework
+restore-diag.txt:7881:                           Alias = net10.0
+restore-diag.txt:7911:                           Alias = net9.0
+restore-diag.txt:7912:                   SupportedNETFrameworkTargetFramework
+restore-diag.txt:7958:                   SupportedNETStandardTargetFramework
+restore-diag.txt:7990:                   SupportedTargetFramework
+restore-diag.txt:7999:                           Alias = net10.0
+restore-diag.txt:8029:                           Alias = net9.0
+restore-diag.txt:8348:07:21:45.371   1:5>Target "_CheckForUnsupportedNETCoreVersion: (TargetId:11)" in file "C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.TargetFrameworkInference.targets" from project "C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\SkillBridge.Api.csproj" (target "CollectPackageReferences" depends on it):
+restore-diag.txt:8350:07:21:45.372   1:5>Target "_CheckForUnsupportedCppNETCoreVersion: (TargetId:12)" in file "C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.TargetFrameworkInference.targets" from project "C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\SkillBridge.Api.csproj" (target "CollectPackageReferences" depends on it):
+restore-diag.txt:8353:                   Using "CheckIfPackageReferenceShouldBeFrameworkReference" task from assembly "C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\..\tools\net10.0\Microsoft.NET.Build.Tasks.dll".
+restore-diag.txt:8408:                   Using "CheckForImplicitPackageReferenceOverrides" task from assembly "C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\..\tools\net10.0\Microsoft.NET.Build.Tasks.dll".
+restore-diag.txt:8426:                   Using "ApplyImplicitVersions" task from assembly "C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\..\tools\net10.0\Microsoft.NET.Build.Tasks.dll".
+restore-diag.txt:8445:                                     TargetFrameworkVersion=1.0
+restore-diag.txt:8449:                                     TargetFrameworkVersion=1.1
+restore-diag.txt:8453:                                     TargetFrameworkVersion=2.0
+restore-diag.txt:8457:                                     TargetFrameworkVersion=2.1
+restore-diag.txt:8461:                                     TargetFrameworkVersion=2.2
+restore-diag.txt:8465:                                     TargetFrameworkVersion=2.1
+restore-diag.txt:8469:                                     TargetFrameworkVersion=2.1
+restore-diag.txt:8473:                                     TargetFrameworkVersion=2.2
+restore-diag.txt:8477:                                     TargetFrameworkVersion=2.2 (TaskId:19)
+restore-diag.txt:8478:                     Task Parameter:TargetFrameworkVersion=9.0 (TaskId:19)
+restore-diag.txt:8487:                   Set Property: _MinNonEolTargetFrameworkForTrimming=net8.0
+restore-diag.txt:8488:                   Set Property: _MinNonEolTargetFrameworkForSingleFile=net8.0
+restore-diag.txt:8489:                   Set Property: _MinNonEolTargetFrameworkForAot=net8.0
+restore-diag.txt:8494:                   Using "CheckForDuplicateFrameworkReferences" task from assembly "C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\..\tools\net10.0\Microsoft.NET.Build.Tasks.dll".
+restore-diag.txt:8509:                   Using "ProcessFrameworkReferences" task from assembly "C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\..\tools\net10.0\Microsoft.NET.Build.Tasks.dll".
+restore-diag.txt:8515:                                     TargetFramework=net10.0
+restore-diag.txt:8518:                                     TargetFramework=net9.0
+restore-diag.txt:8521:                                     TargetFramework=net8.0
+restore-diag.txt:8524:                                     TargetFramework=net7.0
+restore-diag.txt:8527:                                     TargetFramework=net6.0
+restore-diag.txt:8530:                                     TargetFramework=net5.0
+restore-diag.txt:8533:                                     TargetFramework=netcoreapp3.1
+restore-diag.txt:8536:                                     TargetFramework=netcoreapp3.0 (TaskId:21)
+restore-diag.txt:8545:                                     TargetFramework=net10.0
+restore-diag.txt:8550:                                     TargetFramework=net9.0
+restore-diag.txt:8555:                                     TargetFramework=net8.0
+restore-diag.txt:8560:                                     TargetFramework=net7.0
+restore-diag.txt:8565:                                     TargetFramework=net6.0
+restore-diag.txt:8570:                                     TargetFramework=net5.0 (TaskId:21)
+restore-diag.txt:8579:                                     TargetFramework=net10.0
+restore-diag.txt:8584:                                     TargetFramework=net9.0
+restore-diag.txt:8589:                                     TargetFramework=net8.0
+restore-diag.txt:8594:                                     TargetFramework=net7.0 (TaskId:21)
+restore-diag.txt:8598:                                     TargetFramework=net10.0
+restore-diag.txt:8601:                                     TargetFramework=net9.0
+restore-diag.txt:8604:                                     TargetFramework=net8.0
+restore-diag.txt:8607:                                     TargetFramework=net7.0
+restore-diag.txt:8610:                                     TargetFramework=net6.0
+restore-diag.txt:8620:                                     TargetFramework=net10.0
+restore-diag.txt:8630:                                     TargetFramework=net10.0
+restore-diag.txt:8641:                                     TargetFramework=net10.0
+restore-diag.txt:8652:                                     TargetFramework=net10.0
+restore-diag.txt:8662:                                     TargetFramework=net10.0
+restore-diag.txt:8671:                                     TargetFramework=net9.0
+restore-diag.txt:8681:                                     TargetFramework=net9.0
+restore-diag.txt:8692:                                     TargetFramework=net9.0
+restore-diag.txt:8703:                                     TargetFramework=net9.0
+restore-diag.txt:8713:                                     TargetFramework=net9.0
+restore-diag.txt:8722:                                     TargetFramework=net8.0
+restore-diag.txt:8732:                                     TargetFramework=net8.0
+restore-diag.txt:8743:                                     TargetFramework=net8.0
+restore-diag.txt:8754:                                     TargetFramework=net8.0
+restore-diag.txt:8764:                                     TargetFramework=net8.0
+restore-diag.txt:8773:                                     TargetFramework=net7.0
+restore-diag.txt:8783:                                     TargetFramework=net7.0
+restore-diag.txt:8794:                                     TargetFramework=net7.0
+restore-diag.txt:8805:                                     TargetFramework=net7.0
+restore-diag.txt:8815:                                     TargetFramework=net7.0
+restore-diag.txt:8824:                                     TargetFramework=net6.0
+restore-diag.txt:8834:                                     TargetFramework=net6.0
+restore-diag.txt:8845:                                     TargetFramework=net6.0
+restore-diag.txt:8856:                                     TargetFramework=net6.0
+restore-diag.txt:8865:                                     TargetFramework=net6.0
+restore-diag.txt:8875:                                     TargetFramework=net5.0
+restore-diag.txt:8885:                                     TargetFramework=net5.0
+restore-diag.txt:8896:                                     TargetFramework=net5.0
+restore-diag.txt:8907:                                     TargetFramework=net5.0
+restore-diag.txt:8916:                                     TargetFramework=net5.0
+restore-diag.txt:8926:                                     TargetFramework=netcoreapp3.1
+restore-diag.txt:8936:                                     TargetFramework=netcoreapp3.1
+restore-diag.txt:8947:                                     TargetFramework=netcoreapp3.1
+restore-diag.txt:8958:                                     TargetFramework=netcoreapp3.1
+restore-diag.txt:8967:                                     TargetFramework=netcoreapp3.1
+restore-diag.txt:8977:                                     TargetFramework=netcoreapp3.0
+restore-diag.txt:8987:                                     TargetFramework=netcoreapp3.0
+restore-diag.txt:8998:                                     TargetFramework=netcoreapp3.0
+restore-diag.txt:9009:                                     TargetFramework=netcoreapp3.0
+restore-diag.txt:9018:                                     TargetFramework=netcoreapp3.0
+restore-diag.txt:9022:                                     TargetFramework=netstandard2.1
+restore-diag.txt:9029:                     Task Parameter:MinNonEolTargetFrameworkForAot=net8.0 (TaskId:21)
+restore-diag.txt:9039:                                     TargetFramework=net10.0
+restore-diag.txt:9046:                                     TargetFramework=net10.0
+restore-diag.txt:9053:                                     TargetFramework=net9.0
+restore-diag.txt:9060:                                     TargetFramework=net9.0
+restore-diag.txt:9067:                                     TargetFramework=net8.0
+restore-diag.txt:9074:                                     TargetFramework=net8.0
+restore-diag.txt:9081:                                     TargetFramework=net7.0
+restore-diag.txt:9088:                                     TargetFramework=net6.0 (TaskId:21)
+restore-diag.txt:9097:                     Task Parameter:TargetFrameworkVersion=9.0 (TaskId:21)
+restore-diag.txt:9099:                     Task Parameter:FirstTargetFrameworkVersionToSupportTrimAnalyzer=6.0 (TaskId:21)
+restore-diag.txt:9101:                     Task Parameter:FirstTargetFrameworkVersionToSupportSingleFileAnalyzer=6.0 (TaskId:21)
+restore-diag.txt:9102:                     Task Parameter:TargetFrameworkIdentifier=.NETCoreApp (TaskId:21)
+restore-diag.txt:9104:                     Task Parameter:FirstTargetFrameworkVersionToSupportAotAnalyzer=7.0 (TaskId:21)
+restore-diag.txt:9105:                     Task Parameter:MinNonEolTargetFrameworkForTrimming=net8.0 (TaskId:21)
+restore-diag.txt:9110:                                     TargetFramework=net10.0 (TaskId:21)
+restore-diag.txt:9114:                     Task Parameter:MinNonEolTargetFrameworkForSingleFile=net8.0 (TaskId:21)
+restore-diag.txt:9172:                                     TargetFramework=net9.0
+restore-diag.txt:9180:                                     TargetFramework=net9.0
+restore-diag.txt:9189:                                     TargetFramework=net9.0
+restore-diag.txt:9198:                                     TargetFramework=net9.0
+restore-diag.txt:9206:                                     TargetFramework=net9.0
+restore-diag.txt:9209:                         _KnownRuntimeIdentifierPlatformsForTargetFramework=
+restore-diag.txt:9229:                   Using "ResolveAppHosts" task from assembly "C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\..\tools\net10.0\Microsoft.NET.Build.Tasks.dll".
+restore-diag.txt:9241:                                     TargetFramework=net10.0
+restore-diag.txt:9247:                                     TargetFramework=net9.0
+restore-diag.txt:9253:                                     TargetFramework=net8.0
+restore-diag.txt:9259:                                     TargetFramework=net7.0
+restore-diag.txt:9265:                                     TargetFramework=net6.0
+restore-diag.txt:9270:                                     TargetFramework=net5.0
+restore-diag.txt:9275:                                     TargetFramework=netcoreapp3.1
+restore-diag.txt:9280:                                     TargetFramework=netcoreapp3.0 (TaskId:22)
+restore-diag.txt:9283:                     Task Parameter:TargetFrameworkVersion=9.0 (TaskId:22)
+restore-diag.txt:9284:                     Task Parameter:TargetFrameworkIdentifier=.NETCoreApp (TaskId:22)
+restore-diag.txt:9463:07:21:45.610   1:6>Target "_GetRestoreTargetFrameworkOverride: (TargetId:30)" in file "C:\Program Files\dotnet\sdk\10.0.203\NuGet.targets" from project "C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\SkillBridge.Api.csproj" (target "_GetRestoreTargetFrameworksOutput" depends on it):
+restore-diag.txt:9464:07:21:45.610   1:6>Done building target "_GetRestoreTargetFrameworkOverride" in project "SkillBridge.Api.csproj".: (TargetId:30)
+restore-diag.txt:9465:07:21:45.610   1:6>Target "_GetRestoreTargetFrameworksOutput: (TargetId:31)" in file "C:\Program Files\dotnet\sdk\10.0.203\NuGet.targets" from project "C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\SkillBridge.Api.csproj" (target "_GenerateRestoreProjectSpec" depends on it):
+restore-diag.txt:9467:                   Set Property: _TargetFrameworkToBeUsed=
+restore-diag.txt:9468:                   Using "GetProjectTargetFrameworksTask" task from assembly "C:\Program Files\dotnet\sdk\10.0.203\NuGet.Build.Tasks.dll".
+restore-diag.txt:9469:                   Task "GetProjectTargetFrameworksTask" (TaskId:29)
+restore-diag.txt:9470:                     Task Parameter:TargetFramework=net9.0 (TaskId:29)
+restore-diag.txt:9471:                     Task Parameter:TargetFrameworkMoniker=.NETCoreApp,Version=v9.0 (TaskId:29)
+restore-diag.txt:9473:                     Output Property: _RestoreProjectFramework=net9.0 (TaskId:29)
+restore-diag.txt:9474:                   Done executing task "GetProjectTargetFrameworksTask". (TaskId:29)
+restore-diag.txt:9475:                   Added Item(s): _RestoreTargetFrameworksOutputFiltered=net9.0
+restore-diag.txt:9476:07:21:45.613   1:6>Done building target "_GetRestoreTargetFrameworksOutput" in project "SkillBridge.Api.csproj".: (TargetId:31)
+restore-diag.txt:9599:                     Task Parameter:TargetFrameworks=net9.0 (TaskId:35)
+restore-diag.txt:9616:                     Task Parameter:TargetFrameworks=net9.0 (TaskId:36)
+restore-diag.txt:9623:                                     TargetFrameworks=net9.0
+restore-diag.txt:9629:                                     TargetFrameworks=net9.0
+restore-diag.txt:9637:                                     TargetFrameworks=net9.0
+restore-diag.txt:9643:                                     TargetFrameworks=net9.0
+restore-diag.txt:9649:                     Task Parameter:TargetFrameworks=net9.0 (TaskId:37)
+restore-diag.txt:9666:                                     TargetFrameworks=net9.0
+restore-diag.txt:9672:                                     TargetFrameworks=net9.0
+restore-diag.txt:9678:                                     TargetFrameworks=net9.0
+restore-diag.txt:9684:                                     TargetFrameworks=net9.0
+restore-diag.txt:9690:                     Task Parameter:TargetFrameworks=net9.0 (TaskId:38)
+restore-diag.txt:9706:                                     TargetFrameworks=net9.0
+restore-diag.txt:9711:                                     TargetFrameworks=net9.0
+restore-diag.txt:9716:                     Task Parameter:TargetFrameworks=net9.0 (TaskId:39)
+restore-diag.txt:9721:                     Task Parameter:TargetFrameworks=net9.0 (TaskId:40)
+restore-diag.txt:9735:                                   TargetFramework=net9.0
+restore-diag.txt:9736:                                   TargetFrameworkIdentifier=.NETCoreApp
+restore-diag.txt:9737:                                   TargetFrameworkMoniker=.NETCoreApp,Version=v9.0
+restore-diag.txt:9738:                                   TargetFrameworkProfile=
+restore-diag.txt:9739:                                   TargetFrameworkVersion=v9.0
+restore-diag.txt:9744:                                   Type=TargetFrameworkInformation
+restore-diag.txt:9807:                                     TargetFrameworks=net9.0
+restore-diag.txt:9816:                                     TargetFrameworks=net9.0
+restore-diag.txt:9827:                                     TargetFrameworks=net9.0
+restore-diag.txt:9836:                                     TargetFrameworks=net9.0
+restore-diag.txt:9845:                                     TargetFrameworks=net9.0
+restore-diag.txt:9854:                                     TargetFrameworks=net9.0
+restore-diag.txt:9863:                                     TargetFrameworks=net9.0
+restore-diag.txt:9872:                                     TargetFrameworks=net9.0
+restore-diag.txt:9882:                                     TargetFrameworks=net9.0
+restore-diag.txt:9890:                                     TargetFrameworks=net9.0
+restore-diag.txt:9904:                                     TargetFramework=net9.0
+restore-diag.txt:9905:                                     TargetFrameworkIdentifier=.NETCoreApp
+restore-diag.txt:9906:                                     TargetFrameworkMoniker=.NETCoreApp,Version=v9.0
+restore-diag.txt:9907:                                     TargetFrameworkProfile=
+restore-diag.txt:9908:                                     TargetFrameworkVersion=v9.0
+restore-diag.txt:9913:                                     Type=TargetFrameworkInformation
+restore-diag.txt:9917:07:21:45.628     1>Target "_CollectTargetFrameworkForTelemetry: (TargetId:43)" in file "C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.TargetFrameworkInference.targets" from project "C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\SkillBridge.Api.csproj" (target "Restore" depends on it):
+restore-diag.txt:9920:                           TargetFrameworkVersion
+restore-diag.txt:9983:                   Using "AllowEmptyTelemetry" task from assembly "C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\..\tools\net10.0\Microsoft.NET.Build.Tasks.dll".
+restore-diag.txt:9987:                             TargetFrameworkVersion
+restore-diag.txt:10020:                     Task Parameter:EventName=targetframeworkeval (TaskId:41)
+restore-diag.txt:10022:07:21:45.629     1>Done building target "_CollectTargetFrameworkForTelemetry" in project "SkillBridge.Api.csproj".: (TargetId:43)
+restore-diag.txt:10023:07:21:45.629     1>Target "_CheckForUnsupportedNETCoreVersion: (TargetId:44)" in file "C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.TargetFrameworkInference.targets" from project "C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\SkillBridge.Api.csproj" (target "Restore" depends on it):
+restore-diag.txt:10025:07:21:45.630     1>Target "_CheckForUnsupportedCppNETCoreVersion: (TargetId:45)" in file "C:\Program Files\dotnet\sdk\10.0.203\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.TargetFrameworkInference.targets" from project "C:\Users\ry270\Downloads\New folder (5)\SkillBridge.Api\SkillBridge.Api.csproj" (target "Restore" depends on it):
+restore-diag.txt:10101:                                     TargetFrameworks=net9.0
+restore-diag.txt:10110:                                     TargetFrameworks=net9.0
+restore-diag.txt:10121:                                     TargetFrameworks=net9.0
+restore-diag.txt:10130:                                     TargetFrameworks=net9.0
+restore-diag.txt:10139:                                     TargetFrameworks=net9.0
+restore-diag.txt:10148:                                     TargetFrameworks=net9.0
+restore-diag.txt:10157:                                     TargetFrameworks=net9.0
+restore-diag.txt:10166:                                     TargetFrameworks=net9.0
+restore-diag.txt:10176:                                     TargetFrameworks=net9.0
+restore-diag.txt:10184:                                     TargetFrameworks=net9.0
+restore-diag.txt:10198:                                     TargetFramework=net9.0
+restore-diag.txt:10199:                                     TargetFrameworkIdentifier=.NETCoreApp
+restore-diag.txt:10200:                                     TargetFrameworkMoniker=.NETCoreApp,Version=v9.0
+restore-diag.txt:10201:                                     TargetFrameworkProfile=
+restore-diag.txt:10202:                                     TargetFrameworkVersion=v9.0
+restore-diag.txt:10207:                                     Type=TargetFrameworkInformation
+restore-diag.txt:10299:        0 ms  _GetRestoreTargetFrameworkOverride         1 calls
+restore-diag.txt:10316:        2 ms  _CollectTargetFrameworkForTelemetry        1 calls
+restore-diag.txt:10321:        3 ms  _GetRestoreTargetFrameworksOutput          1 calls
+restore-diag.txt:10348:        2 ms  GetProjectTargetFrameworksTask             1 calls
+
